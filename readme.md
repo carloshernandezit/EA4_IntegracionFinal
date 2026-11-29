@@ -13,7 +13,7 @@ El repositorio tiene tres actividades anteriores y las pruebas de calidad de dat
 | Carpeta | Materia | De qué trata |
 |---|---|---|
 | `EA1_DiagramaClases_CarlosHernandez` | Programación Orientada a Objetos II | Diagrama de clases UML de un sistema de biblioteca, con autores, libros y préstamos, aplicando principios SOLID |
-| `EA2_CarlosHernandez_ Staging _Jardineria` | Base de Datos II | Creación de la base de datos Staging a partir de la base Jardinería, con carga y validación |
+| `EA2_CarlosHernandez_Staging_Jardineria` | Base de Datos II | Creación de la base de datos Staging a partir de la base Jardinería, con carga y validación |
 | `EA3_Carlos_Hernandez_ProcesoETL` | Base de Datos II | Proceso completo de extracción, limpieza, transformación y carga hasta llegar al data mart |
 | `Prueba_Calidad_De_Datos` | Base de Datos II | Pruebas en SQL que revisan la calidad de los datos en las cuatro capas del proceso |
 
