@@ -25,7 +25,7 @@ EA4_CarlosHernandez_IntegracionFinal/
 ├── EA1_DiagramaClases_CarlosHernandez/
 │   └── EA1_DiagramaClases_CarlosHernandez.pdf
 ├── EA2_CarlosHernandez_Staging_Jardineria/
-│   ├── EA2_Carlos_Hernandez_Staging _Jardineria.pdf
+│   ├── EA2_Carlos_Hernandez_Staging_Jardineria.pdf
 │   ├── Backups/
 │   └── Scripts/
 ├── EA3_Carlos_Hernandez_ProcesoETL/
@@ -39,7 +39,6 @@ EA4_CarlosHernandez_IntegracionFinal/
     ├── 03_pruebas_limpieza.sql
     ├── 04_pruebas_datamart.sql
     └── Resultados/
-        ├── README.md
         └── capturas de pantalla de cada prueba
 ```
 
